@@ -1,0 +1,12 @@
+{
+  "event_name": "Spring Analytics Showcase",
+  "event_type": "University networking lunch",
+  "guests": 40,
+  "budget_usd": 800,
+  "service_style": "Buffet",
+  "meals": "Lunch",
+  "cuisine": "Mediterranean, crowd-pleasing, easy to eat standing",
+  "dietary": "vegetarian: 6\nvegan: 2\ngluten-free: 3\nnut allergy: 2",
+  "notes": "Venue has warming trays but no oven. Setup starts 1 hour before.",
+  "buffer_pct": 10
+}
