@@ -33,3 +33,8 @@ The CSV upload looks for any column whose header contains "diet" or "allerg" and
 - Leftover / waste estimate by service style
 - Export shopping list to CSV or Google Sheets
 - Evaluation: run 20 test events and count coverage gaps and allergen misses before vs after the checks
+
+## Final presentation and prototype
+- **Video:** [`video/Event Planner Presentation Video.mp4`](video/Event%20Planner%20Presentation%20Video.mp4), the final presentation and demo
+- **Prototype (live):** https://claude.ai/artifact/XtYRrvesHZ2b4MRYxcx5pL
+- **Prototype (offline copy):** [`prototype/index.html`](prototype/index.html). Download it and open it in a browser. The live version saves data between visits; the offline copy runs on its own without that.
